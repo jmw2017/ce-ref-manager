@@ -1,1 +1,47 @@
-fetch('./latest.json')
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Literature Scout Inbox</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+    input { width: 100%; padding: 0.6rem; margin: 1rem 0; font-size: 1rem; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin-bottom: 0.75rem; }
+    .meta { color: #555; font-size: 0.9rem; margin-top: 0.25rem; }
+  </style>
+</head>
+<body>
+  <h1>Literature Scout Inbox</h1>
+  <input id="filter" type="search" placeholder="Filter by title, author, topic, or DOI..." />
+  <div id="status">Loading latest digest...</div>
+  <div id="list"></div>
+  <script>
+    const statusEl = document.getElementById('status');
+    const listEl = document.getElementById('list');
+    const filterEl = document.getElementById('filter');
+    let items = [];
+
+    function render() {
+      const q = filterEl.value.trim().toLowerCase();
+      const filtered = items.filter(it => JSON.stringify(it).toLowerCase().includes(q));
+      statusEl.textContent = `Showing ${filtered.length} of ${items.length} items`;
+      listEl.innerHTML = filtered.map(it => {
+        const title = it.title || it.display_name || 'Untitled';
+        const meta = [it.publication_year || it.year, it.doi].filter(Boolean).join(' · ');
+        return `<div class="card"><strong>${title}</strong><div class="meta">${meta}</div></div>`;
+      }).join('');
+    }
+
+    fetch('./latest.json')
+      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+      .then(data => {
+        items = Array.isArray(data) ? data : (data.items || data.results || data.entries || []);
+        render();
+      })
+      .catch(err => { statusEl.textContent = `Could not load latest.json (${err.message})`; });
+
+    filterEl.addEventListener('input', render);
+  </script>
+</body>
+</html>
