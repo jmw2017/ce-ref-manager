@@ -1,0 +1,27 @@
+name: Weekly Literature Scout
+on:
+  schedule:
+    - cron: "0 13 * * 1" # Mondays at 13:00 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/weekly-scout.mjs
+        env:
+          BACKUP_JSON: mgt_curriculum_backup.json
+          CONTACT_EMAIL: your-email@domain.com
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scout_digests/ docs/scout/
+          git diff --staged --quiet || git commit -m "chore: weekly literature scout digest"
+          git diff --staged --quiet || git push
