@@ -3,45 +3,174 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Literature Scout Inbox</title>
+  <title>Literature Scout Digest (2026-12-26)</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
-    input { width: 100%; padding: 0.6rem; margin: 1rem 0; font-size: 1rem; }
-    .card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin-bottom: 0.75rem; }
-    .meta { color: #555; font-size: 0.9rem; margin-top: 0.25rem; }
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; background: #f7f5f0; color: #1c1917; }
+    .controls { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1rem 0; }
+    button, input { padding: .5rem .75rem; border-radius: 8px; border: 1px solid #d6d3d1; background: #fff; cursor: pointer; }
+    button.active { background: #1c1917; color: #fff; border-color: #1c1917; }
+    .card { background: #fff; border: 1px solid #e7e5e4; border-radius: 10px; padding: 1rem; margin-bottom: .75rem; }
+    .card h3 { margin: 0 0 .35rem; font-size: 1rem; }
+    .meta { font-size: .85rem; color: #57534e; margin-bottom: .4rem; }
+    .doi a { font-size: .85rem; color: #065f46; word-break: break-all; }
   </style>
 </head>
 <body>
-  <h1>Literature Scout Inbox</h1>
-  <input id="filter" type="search" placeholder="Filter by title, author, topic, or DOI..." />
-  <div id="status">Loading latest digest...</div>
-  <div id="list"></div>
+  <h1>Weekly Literature Scout</h1>
+  <p>Digest: <strong>2026-12-26</strong> · Window since <strong>2026-12-12</strong> · New finds: <strong>25</strong></p>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Filter title, author, venue..." />
+    <button class="active" data-filter="all">All (25)</button>
+    <button data-filter="cites_existing">Citing (8)</button>
+    <button data-filter="by_cited_author">By Authors (5)</button>
+    <button data-filter="related_theme">Related (12)</button>
+  </div>
+  <div id="list">
+    <article class="card" data-type="cites_existing">
+    <h3>Addressing Comorbid Posttraumatic Stress Disorder and Substance Use Disorders Among Individuals Involved in the Criminal Legal System: A Qualitative Study of Clinician Perspectives</h3>
+    <div class="meta">Journal of Dual Diagnosis · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.1080/15504263.2026.2783500" target="_blank" rel="noreferrer">https://doi.org/10.1080/15504263.2026.2783500</a></div>
+  </article>
+<article class="card" data-type="cites_existing">
+    <h3>Access to Psychiatrists and Psychologists in Affordable Care Act Marketplace Plans</h3>
+    <div class="meta">JAMA Psychiatry · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.1001/jamapsychiatry.2026.4312" target="_blank" rel="noreferrer">https://doi.org/10.1001/jamapsychiatry.2026.4312</a></div>
+  </article>
+<article class="card" data-type="cites_existing">
+    <h3>Differential Associations Between Psychiatric Multimorbidity and Substance Use Disorders Among Unemployed US Veterans: A Cross‐Sectional Study</h3>
+    <div class="meta">Health Science Reports · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.1002/hsr2.73561" target="_blank" rel="noreferrer">https://doi.org/10.1002/hsr2.73561</a></div>
+  </article>
+<article class="card" data-type="cites_existing">
+    <h3>From Childhood Trauma to Dominance in Relationships: Dissociation and Power in the Development of the Dark Triad Traits</h3>
+    <div class="meta">Journal of Aggression, Maltreatment &amp; Trauma · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.1080/10926771.2026.2778716" target="_blank" rel="noreferrer">https://doi.org/10.1080/10926771.2026.2778716</a></div>
+  </article>
+<article class="card" data-type="cites_existing">
+    <h3>Personalized Risk Communication, Precommitments, and Accountability in Opioid Prescribing: A Cluster Randomized Clinical Trial</h3>
+    <div class="meta">JAMA Internal Medicine · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.1001/jamainternmed.2026.6587" target="_blank" rel="noreferrer">https://doi.org/10.1001/jamainternmed.2026.6587</a></div>
+  </article>
+<article class="card" data-type="cites_existing">
+    <h3>Childbirth, Telehealth Adoption, and Mental Health Therapy: An Analysis using U.S. Insurance Claims Data</h3>
+    <div class="meta">Health Affairs Scholar · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.1093/haschl/qxag351" target="_blank" rel="noreferrer">https://doi.org/10.1093/haschl/qxag351</a></div>
+  </article>
+<article class="card" data-type="cites_existing">
+    <h3>Perceived Treatment Outcome in Professional Versus Peer-Led Substance Use Groups</h3>
+    <div class="meta">Digital Commons (Liberty University) · 2026</div>
+    <div class="doi">No DOI</div>
+  </article>
+<article class="card" data-type="cites_existing">
+    <h3>INVESTIGATING PERCEIVED PSYCHOTHERAPEUTIC LEADERSHIP TO IMPROVE CLIENT WELL-BEING WITHIN COLLABORATIVE CARE</h3>
+    <div class="meta">Scholars Crossing (Liberty University) · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.13140/rg.2.2.18082.26568" target="_blank" rel="noreferrer">https://doi.org/10.13140/rg.2.2.18082.26568</a></div>
+  </article>
+<article class="card" data-type="by_cited_author">
+    <h3>UNIVERSITETETS OLDSAKSAMLING, OSLO. HISTORISK MUSEUM, UNIVERSITETET I BERGEN. Arkeologiske undersokelser ved Tyin sommeren 1962. Innberetning om registrering av fortidsminner ved Tyin, Øye s., Vang pgd., Oppland, i tiden 27/6 - 27/7-1962.</h3>
+    <div class="meta">Lavik · NVA (Nasjonalt vitenarkiv) · 2026</div>
+    <div class="doi">No DOI</div>
+  </article>
+<article class="card" data-type="by_cited_author">
+    <h3>Lauric acid attenuates 14-day DDC-induced cholangiopathy in association with reduced NF-κB-CCL2 signaling and restored LRH-1-regulated gene expression</h3>
+    <div class="meta">Sokol · World Journal of Gastroenterology · 2027</div>
+    <div class="doi"><a href="https://doi.org/10.3748/wjg.125044" target="_blank" rel="noreferrer">https://doi.org/10.3748/wjg.125044</a></div>
+  </article>
+<article class="card" data-type="by_cited_author">
+    <h3>Thermal and Mechanical Properties of Polyvinyl Chloride (PVC)-Based Composites Filled with Treated Filter Cake (TFC)</h3>
+    <div class="meta">Lu · Chemical Methodologies · 2027</div>
+    <div class="doi"><a href="https://doi.org/10.48309/chemm.2027.589886.2176" target="_blank" rel="noreferrer">https://doi.org/10.48309/chemm.2027.589886.2176</a></div>
+  </article>
+<article class="card" data-type="by_cited_author">
+    <h3>At the End of the World: A Transdisciplinary Approach to the Apocalyptic Imaginary in the Past and Present</h3>
+    <div class="meta">Han · De Gruyter eBooks · 2027</div>
+    <div class="doi"><a href="https://doi.org/10.1515/9783112236635" target="_blank" rel="noreferrer">https://doi.org/10.1515/9783112236635</a></div>
+  </article>
+<article class="card" data-type="by_cited_author">
+    <h3>Schulen im digitalen Wandel: Stand und Entwicklungen in der Schweiz</h3>
+    <div class="meta">Han · hep Verlag eBooks · 2027</div>
+    <div class="doi"><a href="https://doi.org/10.36933/9783035529616" target="_blank" rel="noreferrer">https://doi.org/10.36933/9783035529616</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>Head-on Collision: The most effective antidote to the resistance</h3>
+    <div class="meta">Journal of Contemporary ISTDP · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.70839/0bmezz08" target="_blank" rel="noreferrer">https://doi.org/10.70839/0bmezz08</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>The Six Triangles of the CTA</h3>
+    <div class="meta">Journal of Contemporary ISTDP · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.70839/038jgy08" target="_blank" rel="noreferrer">https://doi.org/10.70839/038jgy08</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>Characteristics of ineffective mentalizing in mentalization-based therapy groups with antisocial personality disorder and substance use</h3>
+    <div class="meta">Research in Psychotherapy: Psychopathology, Process and Outcome · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.4081/ripppo.2026.906" target="_blank" rel="noreferrer">https://doi.org/10.4081/ripppo.2026.906</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>Awareness and Beyond: Reporting on Psychiatry Residents&#39; Experiences in a Pilot Process-Based Antiracism Workshop</h3>
+    <div class="meta">Research Square · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.21203/rs.3.rs-11976715/v1" target="_blank" rel="noreferrer">https://doi.org/10.21203/rs.3.rs-11976715/v1</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>Finding the right words: a process-informed framework for therapist language in acupoint tapping psychotherapy</h3>
+    <div class="meta">Frontiers in Psychology · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.3389/fpsyg.2026.1800386" target="_blank" rel="noreferrer">https://doi.org/10.3389/fpsyg.2026.1800386</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>The Lived Experiences Of EMDR Therapists Working With Post-Traumatic Stress Disorder And Co-Occurring Suicidal Ideation Clients: A Descriptive Phenomenological Study</h3>
+    <div class="meta">Plymouth University · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.24382/btjq-bh06" target="_blank" rel="noreferrer">https://doi.org/10.24382/btjq-bh06</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>Bağımlılıkta İktidar Ağı: Klinisyenler ve Terapistler İçin Kuram, Vaka Formülasyonu ve Müdahale Rehberi</h3>
+    <div class="meta">Akademisyen Kitabevi eBooks · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.37609/akya.4549" target="_blank" rel="noreferrer">https://doi.org/10.37609/akya.4549</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>Understanding Disclosure in Clinical Supervision: a Photo-Elicitation Study</h3>
+    <div class="meta">University of Hertfordshire Research Archive (University of Hertfordshire) · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.18745/uhra.herts.ac.uk.00027686" target="_blank" rel="noreferrer">https://doi.org/10.18745/uhra.herts.ac.uk.00027686</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>Hurtful language in psychiatry: describing people diagnosed with borderline personality disorder</h3>
+    <div class="meta">International Journal of Psychiatric Trainees · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.55922/001c.176648" target="_blank" rel="noreferrer">https://doi.org/10.55922/001c.176648</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>From research to practice: A literature review of the core conflictual relationship theme (CCRT) method.</h3>
+    <div class="meta">Psychotherapy · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.1037/pst0000653" target="_blank" rel="noreferrer">https://doi.org/10.1037/pst0000653</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>Latent profiles of Korean therapists’ personal–relational functioning and their links to early maladaptive schemas: a person-centered cross-sectional study</h3>
+    <div class="meta">Research Square · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.21203/rs.3.rs-11645030/v1" target="_blank" rel="noreferrer">https://doi.org/10.21203/rs.3.rs-11645030/v1</a></div>
+  </article>
+<article class="card" data-type="related_theme">
+    <h3>Psychopathology of Evil: Theoretical Framework and Clinical Presentation of Malignant Narcissism</h3>
+    <div class="meta">Psikiyatride Guncel Yaklasimlar - Current Approaches in Psychiatry · 2026</div>
+    <div class="doi"><a href="https://doi.org/10.18863/pgy.1939690" target="_blank" rel="noreferrer">https://doi.org/10.18863/pgy.1939690</a></div>
+  </article>
+  </div>
   <script>
-    const statusEl = document.getElementById('status');
-    const listEl = document.getElementById('list');
-    const filterEl = document.getElementById('filter');
-    let items = [];
-
-    function render() {
-      const q = filterEl.value.trim().toLowerCase();
-      const filtered = items.filter(it => JSON.stringify(it).toLowerCase().includes(q));
-      statusEl.textContent = `Showing ${filtered.length} of ${items.length} items`;
-      listEl.innerHTML = filtered.map(it => {
-        const title = it.title || it.display_name || 'Untitled';
-        const meta = [it.publication_year || it.year, it.doi].filter(Boolean).join(' · ');
-        return `<div class="card"><strong>${title}</strong><div class="meta">${meta}</div></div>`;
-      }).join('');
+    const q = document.getElementById("q");
+    const buttons = [...document.querySelectorAll("button[data-filter]")];
+    const cards = [...document.querySelectorAll(".card")];
+    let filter = "all";
+    function apply() {
+      const term = q.value.trim().toLowerCase();
+      for (const c of cards) {
+        const okType = filter === "all" || c.dataset.type === filter;
+        const okText = !term || c.textContent.toLowerCase().includes(term);
+        c.style.display = okType && okText ? "" : "none";
+      }
     }
-
-    fetch('./latest.json')
-      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
-      .then(data => {
-        items = Array.isArray(data) ? data : (data.items || data.results || data.entries || []);
-        render();
-      })
-      .catch(err => { statusEl.textContent = `Could not load latest.json (${err.message})`; });
-
-    filterEl.addEventListener('input', render);
+    buttons.forEach(b => b.addEventListener("click", () => {
+      filter = b.dataset.filter;
+      buttons.forEach(x => x.classList.toggle("active", x === b));
+      apply();
+    }));
+    q.addEventListener("input", apply);
   </script>
 </body>
 </html>
